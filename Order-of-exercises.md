@@ -4,3 +4,4 @@ This page lists the exercises and the knowledge required to solve them, so that 
 - meetup: date arithmetic
 - perfect-numbers: basic integer arithmetic and list processing
 - hamming: basic string and list processing
+- grains: basic integer arithmetic
