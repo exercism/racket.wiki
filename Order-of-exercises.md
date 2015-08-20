@@ -5,3 +5,4 @@ This page lists the exercises and the knowledge required to solve them, so that 
 - perfect-numbers: basic integer arithmetic and list processing
 - hamming: basic string and list processing
 - grains: basic integer arithmetic
+- bob: string processing
