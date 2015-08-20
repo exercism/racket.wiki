@@ -5,5 +5,5 @@ This page lists the exercises and the knowledge required to solve them, so that 
 - perfect-numbers: integer arithmetic and list processing
 - hamming: string and list processing
 - grains: integer arithmetic
-- leap: integer arithmetic
+- leap: boolean and integer arithmetic
 - bob: string processing
