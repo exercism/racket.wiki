@@ -2,7 +2,8 @@ This page lists the exercises and the knowledge required to solve them, so that 
 
 - hello-world: optional arguments
 - meetup: date arithmetic
-- perfect-numbers: basic integer arithmetic and list processing
-- hamming: basic string and list processing
-- grains: basic integer arithmetic
+- perfect-numbers: integer arithmetic and list processing
+- hamming: string and list processing
+- grains: integer arithmetic
+- leap: integer arithmetic
 - bob: string processing
