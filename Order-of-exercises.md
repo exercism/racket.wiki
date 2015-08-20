@@ -2,3 +2,4 @@ This page lists the exercises and the knowledge required to solve them, so that 
 
 - hello-world: optional arguments
 - meetup: date arithmetic
+- perfect-numbers: basic integer arithmetic and list processing
