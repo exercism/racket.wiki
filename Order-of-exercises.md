@@ -9,3 +9,4 @@ This page lists the exercises and the knowledge required to solve them, so that 
 - bob: string processing
 - raindrops: string and list processing
 - rna-transcription: string and list processing
+- phone-number: list processing, string and character processing and formatting
