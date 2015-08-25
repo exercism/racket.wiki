@@ -1,7 +1,6 @@
 This page lists the exercises and the knowledge required to solve them, so that we can come up with a good order for the exercises.
 
 - hello-world: optional arguments
-- meetup: date arithmetic
 - perfect-numbers: integer arithmetic and list processing
 - difference-of-squares: integer arithmetic and list processing
 - hamming: string and list processing
@@ -16,3 +15,5 @@ This page lists the exercises and the knowledge required to solve them, so that 
 - phone-number: list processing, string and character processing and formatting
 - word-count: iteration; hash table, list and string processing
 - gigasecond: integer arithmetic, date processing, module import
+
+- meetup: date arithmetic
