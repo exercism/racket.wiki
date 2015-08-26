@@ -18,4 +18,4 @@ This page lists the exercises and the knowledge required to solve them, so that 
 - list-ops: list processing
 
 ### Exercises not yet ready
-- meetup: date arithmetic (#9)
+- meetup: date arithmetic (https://github.com/exercism/xracket/pull/9)
