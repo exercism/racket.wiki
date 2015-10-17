@@ -7,6 +7,7 @@ This page lists the exercises and the knowledge required to solve them, so that 
 - perfect-numbers: integer arithmetic and list processing
 - gigasecond: integer arithmetic, date processing, module import
 - bob: string processing
+- accumulate: list processing
 - hamming: string and list processing
 - anagram: string and list processing
 - rna-transcription: string and list processing
